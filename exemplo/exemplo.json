@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Tap sample",
+      "group": "treated",
+      "ph": 7.2,
+      "turbidity_ntu": 0.8,
+      "oxygen_mg_l": 8.1
+    },
+    {
+      "name": "River upstream",
+      "group": "river",
+      "ph": 7.5,
+      "turbidity_ntu": 4.5,
+      "oxygen_mg_l": 9.0
+    },
+    {
+      "name": "Pond",
+      "group": "pond",
+      "ph": 8.1,
+      "turbidity_ntu": 12,
+      "oxygen_mg_l": 6.2
+    },
+    {
+      "name": "Rain barrel",
+      "group": "rain",
+      "ph": 6.3,
+      "turbidity_ntu": 2.0,
+      "oxygen_mg_l": 7.4
+    },
+    {
+      "name": "Well",
+      "group": "groundwater",
+      "ph": 7.0,
+      "turbidity_ntu": 1.5,
+      "oxygen_mg_l": 5.8
+    }
+  ]
+}
